@@ -1,0 +1,20 @@
+package question6_2;
+
+public class Salon extends Store{
+
+	double technology;
+	double kindness;
+	
+	public Salon(
+			String name, String event,
+			double technology, double kindness,
+			double price) {
+		this.name = name;
+		this.event = event;
+		this.technology = technology;
+		this.kindness = kindness;
+		this.price = price;
+	}
+	
+	
+}

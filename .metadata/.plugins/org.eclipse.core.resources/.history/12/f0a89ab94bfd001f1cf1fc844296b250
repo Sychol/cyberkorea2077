@@ -1,0 +1,9 @@
+package question6_2;
+
+public class Salon extends Store{
+
+	double technology;
+	double kindness;
+	
+	
+}

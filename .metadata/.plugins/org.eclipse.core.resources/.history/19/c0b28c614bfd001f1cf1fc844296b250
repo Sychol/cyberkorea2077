@@ -1,0 +1,20 @@
+package question6_2;
+
+public class Restaurant extends Store {
+
+	double service;
+	double flavor;
+	double clean;
+	
+	public Restaurant(
+			String name, String event,
+			double service, double flavor,
+			double clean, double price) {
+		super();
+		this.service = service;
+		this.flavor = flavor;
+		this.clean = clean;
+	}
+
+	
+}

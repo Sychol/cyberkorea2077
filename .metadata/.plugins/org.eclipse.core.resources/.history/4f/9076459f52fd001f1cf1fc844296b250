@@ -1,0 +1,62 @@
+package question6_2;
+
+import java.util.Scanner;
+
+public class Main {
+
+	public static void main(String[] args) {
+
+		StoreController storeCon = new StoreController();
+
+		Scanner sc = new Scanner(System.in);
+		while (true) {
+			System.out.print("[1]음식점보기 [2]미용실보기 [3]상세보기 [4]평점보기 [5]종료 >> ");
+			int input = sc.nextInt();
+			sc.nextLine();
+			if (input == 1) {
+				System.out.println("====음식점보기====");
+				int index = 1;
+				for (Store s : storeCon.getlist()) {
+					if (s.getEvent().equals("음식점")) {
+						System.out.println(index + ". " + s.getName() + "\t평점 : " + s.grade());
+						index++;
+					}
+				}
+			} else if (input == 2) {
+				System.out.println("====미용실보기====");
+				int index = 1;
+				for (Store s : storeCon.getlist()) {
+					if (s.getEvent().equals("미용실")) {
+						System.out.println(index + ". " + s.getName() + "\t평점 : " + s.grade());
+						index++;
+					}
+				}
+			} else if (input == 3) {
+				System.out.println("====상세정보====");
+				System.out.print("가게명 입력 : ");
+				String inputName = sc.nextLine();
+				for (Store s : storeCon.getlist()) {
+					if (inputName.equals(s.getName())) {
+						System.out.println("가게명 : " + s.getName());
+						System.out.println("10\t20\t30\t40\t50\t60\t70\t80\t90\t100");
+						int i = 10;
+						while (s.grade() / i != 0) {
+							System.out.println("*\t");
+							i += 10;
+						}
+						System.out.println("평점 : " + s.grade());
+					}
+				}
+			} else if (input == 4) {
+
+			} else if (input == 5) {
+				break;
+			} else {
+				System.out.println("정확한 숫자를 입력해주세요");
+			}
+
+		}
+		sc.close();
+	}
+
+}

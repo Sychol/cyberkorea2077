@@ -1,0 +1,11 @@
+package question6_2;
+
+import java.util.ArrayList;
+
+public class StoreController {
+
+	ArrayList<Store> list = new ArrayList<Store>();
+	
+	Store a1 = new Restaurant("해성식당", "음식점", 70, 75, 80, 75);
+
+}

@@ -1,0 +1,29 @@
+package question6_2;
+
+public class Salon extends Store{
+
+	double technology;
+	double kindness;
+	
+	// Constructor
+	public Salon(
+			String name, String event,
+			double technology, double kindness,
+			double price) {
+		this.name = name;
+		this.event = event;
+		this.technology = technology;
+		this.kindness = kindness;
+		this.price = price;
+	}
+
+	// 점수 평균 출력 (소수점 2자리)
+	@Override
+	public double grade() {
+		double avg = (technology + kindness + price)/3;
+		return avg;
+	}
+	
+	
+	
+}

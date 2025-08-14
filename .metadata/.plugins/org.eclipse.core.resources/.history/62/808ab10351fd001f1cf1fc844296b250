@@ -1,0 +1,36 @@
+package question6_2;
+
+import java.util.Scanner;
+
+public class Main {
+
+	public static void main(String[] args) {
+		
+		StoreController storeCon = new StoreController();
+		
+		Scanner sc = new Scanner(System.in);
+		while(true) {
+			int input = sc.nextInt();
+			if(input == 1) {
+				for(Store s : storeCon.getlist()) {
+					if(s.getEvent().equals("음식점")) {
+						
+					}
+				}
+			} else if (input == 2) {
+				
+			} else if (input == 3) {
+			
+			} else if (input == 4) {
+			
+			} else if (input == 5) {
+				break;
+			} else {
+				System.out.println("정확한 숫자를 입력해주세요");
+			}
+				
+		}
+		sc.close();
+	}
+
+}
